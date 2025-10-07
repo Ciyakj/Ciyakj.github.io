@@ -1,0 +1,646 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>CIYA K J</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Ciya K J's Data Science Portfolio" />
+	<meta name="keywords" content="data science, machine learning, analytics, portfolio" />
+	<meta name="author" content="Ciya K J" />
+
+	<meta property="og:title" content="CIYA K J - Data Scientist Portfolio" />
+	<meta property="og:image" content="" />
+	<meta property="og:url" content="" />
+	<meta property="og:site_name" content="Ciya K J Portfolio" />
+	<meta property="og:description" content="Aspiring Data Scientist" />
+	<meta name="twitter:title" content="CIYA K J - Data Scientist Portfolio" />
+	<meta name="twitter:image" content="" />
+	<meta name="twitter:url" content="" />
+	<meta name="twitter:card" content="" />
+
+	<link rel="shortcut icon" href="images/christ_logo_color_circular.png" type="image/x-icon">
+
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/animate.css">
+	<link rel="stylesheet" href="css/icomoon.css">
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/flexslider.css">
+	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+	<style>
+		/* Custom CSS for portfolio enhancements */
+		#colorlib-main {
+			background-color: #fdfdfd;
+		}
+		.services {
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		}
+		.services:hover {
+			transform: scale(1.05);
+			box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+		}
+		
+		#colorlib-main-menu .navbar .collapse {
+			max-height: calc(100vh - 250px);
+			overflow-y: auto;
+			padding-bottom: 20px;
+		}
+		
+		#colorlib-main-menu .navbar .collapse::-webkit-scrollbar { width: 0px; }
+		#colorlib-main-menu .navbar .collapse { -ms-overflow-style: none; scrollbar-width: none; }
+
+		.colorlib-contact .colorlib-feature { display: flex; align-items: center; margin-bottom: 1em; }
+		.colorlib-contact .colorlib-icon { float: none; margin-right: 25px; flex-shrink: 0; }
+		.colorlib-contact .colorlib-text { float: none; width: 100%; }
+
+		.flip-card { background-color: transparent; width: 100%; height: 200px; perspective: 1000px; margin-bottom: 20px; }
+		.flip-card-inner { position: relative; width: 100%; height: 100%; text-align: center; transition: transform 0.6s; transform-style: preserve-3d; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); }
+		.flip-card:hover .flip-card-inner { transform: rotateY(180deg); }
+		.flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; -webkit-backface-visibility: hidden; backface-visibility: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; }
+		.flip-card-front { background-color: #f8f9fa; color: black; }
+		.flip-card-back { background-color: #337ab7; color: white; transform: rotateY(180deg); }
+		.flip-card-front h3 { font-size: 1.5em; }
+		.flip-card-back p { font-size: 0.9em; }
+
+		/* Interactive Timeline CSS */
+		.timeline { list-style: none; padding: 20px 0 20px; position: relative; }
+		.timeline:before { content: ''; position: absolute; top: 0; bottom: 0; left: 40px; width: 2px; background-color: #e9ecef; }
+		.timeline-item { margin-bottom: 20px; position: relative; }
+		.timeline-item:before, .timeline-item:after { content: " "; display: table; }
+		.timeline-item:after { clear: both; }
+		.timeline-icon { position: absolute; top: 0; left: 29px; width: 25px; height: 25px; border-radius: 50%; background: #337ab7; z-index: 1; }
+		.timeline-content { margin-left: 70px; background-color: #fff; padding: 20px; border-radius: 6px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+		.timeline-content h4 { font-weight: bold; }
+		.timeline-content .date { font-weight: 300; color: #777; font-size: 0.9em; margin-bottom: 10px; }
+		
+		/* Leadership Icon List CSS */
+		.leadership-item { display: flex; align-items: flex-start; margin-bottom: 15px; font-size: 1.1em; }
+		.leadership-item .icon { font-size: 1.2em; color: #337ab7; margin-right: 15px; margin-top: 3px; width: 20px; text-align: center; }
+		.leadership-item .text { flex: 1; }
+
+		/* Certification Cards CSS */
+		.cert-card { background: #fff; padding: 25px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; margin-bottom: 30px; transition: transform 0.3s ease, box-shadow 0.3s ease; height: calc(100% - 30px); }
+		.cert-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.12); }
+		.cert-card .icon { font-size: 2.5em; color: #337ab7; margin-bottom: 15px; display: block; }
+		.cert-card h4 { font-size: 1.1em; margin-bottom: 5px; font-weight: 500; }
+		.cert-card p { color: #777; font-size: 0.9em; }
+	</style>
+
+	<script src="js/modernizr-2.6.2.min.js"></script>
+
+</head>
+
+<body>
+	<nav id="brochure-main-menu" role="navigation" class="navbar_main">
+		<div class="logo">
+			<a href="https://christuniversity.in/"><img src="images/christ_logo_color.png" alt="University Logo"></a>
+		</div>
+	</nav>
+
+	<div id="colorlib-page">
+		<div class="container-wrap">
+			<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar"
+				aria-expanded="false" aria-controls="navbar"><i></i></a>
+			<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
+				<div class="text-center">
+					<div class="author-img" style="
+    background-image: url('ciya_profile.JPG');
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+</div>
+
+					<h1 id="colorlib-logo"><a href="index.html">CIYA K J</a></h1>
+					<span class="position"><a href="#">Aspiring Data Scientist</a></span>
+
+				</div>
+				<nav id="colorlib-main-menu" role="navigation" class="navbar">
+					<div id="navbar" class="collapse">
+						<ul>
+							<li><a href="#" data-nav-section="about">About</a></li>
+							<li><a href="#" data-nav-section="offer">What I Offer</a></li>
+							<li><a href="#" data-nav-section="objective">Objective</a></li>
+							<li><a href="#" data-nav-section="experience">Experience</a></li>
+							<li><a href="#" data-nav-section="education">Education</a></li>
+							<li><a href="#" data-nav-section="skills">Skills</a></li>
+							<li><a href="#" data-nav-section="projects">Projects</a></li>
+							<li><a href="#" data-nav-section="leadership">Leadership & Involvement</a></li>
+							<li><a href="#" data-nav-section="certifications">Certifications</a></li>
+							<li><a href="#" data-nav-section="interests">Interests</a></li>
+							<li><a href="#" data-nav-section="contact">Contact</a></li>
+						</ul>
+					</div>
+				</nav>
+			</aside>
+
+			<div id="colorlib-main">
+
+				<section class="colorlib-about" data-section="about">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-12">
+								<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
+									<div class="col-md-12">
+										<div class="about-desc">
+											<span class="heading-meta">Personal Insight</span>
+											<h2 class="colorlib-heading">About Me</h2>
+											<p>
+												<font size="3.8"><strong>I’m Ciya K J</strong>, a driven and passionate data science enthusiast currently pursuing my Master's at Christ University. My core interest lies in leveraging Machine Learning and advanced analytics to extract actionable insights, particularly within the marketing domain. My experience includes developing AI-powered chatbots with NLP and RAG techniques, building predictive models for fraud detection and disease risk, and creating data-driven applications. I am proficient in Python and its associated data science libraries, skilled in various ML models, and experienced with data visualization tools like Tableau and Power BI. I am eager to apply my skills to solve complex business problems and contribute to data-informed decision-making. </font>
+											</p>
+										</div>
+									</div>
+								</div>
+								<div class="row">
+									<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
+										<a href="CIYA KJ_resume.pdf" target="_blank">
+											<div class="services color-4">
+												<span class="icon2">
+													<i class="fas fa-file-alt"></i>
+													<h3>Resume</h3>
+												</span>
+											</div>
+										</a>
+									</div>
+
+									<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
+										<a href="https://linkedin.com/in/ciya-k-j-411224264" target="_blank">
+											<div class="services color-1">
+												<span class="icon2">
+													<i class="icon-linkedin2"></i>
+													<h3>Linkedin</h3>
+												</span>
+											</div>
+										</a>
+									</div>
+
+									<div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
+										<a href="https://github.com/ciyakj" target="_blank">
+											<div class="services color-2">
+												<span class="icon2">
+													<i class="icon-github"></i>
+													<h3>Github</h3>
+												</span>
+											</div>
+										</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="colorlib-about" data-section="offer">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">My Value</span>
+								<h2 class="colorlib-heading">What I Offer</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-4 animate-box" data-animate-effect="fadeInLeft">
+								<div class="flip-card">
+									<div class="flip-card-inner">
+										<div class="flip-card-front">
+											<i class="fas fa-brain fa-3x"></i>
+											<h3>Machine Learning Modeling</h3>
+										</div>
+										<div class="flip-card-back">
+											<p>I build predictive models for classification and regression, using frameworks like Scikit-learn, TensorFlow, and PyTorch to solve real-world problems.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-4 animate-box" data-animate-effect="fadeInUp">
+								<div class="flip-card">
+									<div class="flip-card-inner">
+										<div class="flip-card-front">
+											<i class="fas fa-lightbulb fa-3x"></i>
+											<h3>Data-Driven Insights</h3>
+										</div>
+										<div class="flip-card-back">
+											<p>I transform raw data into actionable insights through exploratory data analysis (EDA), feature engineering, and statistical modeling to guide business strategy.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-4 animate-box" data-animate-effect="fadeInRight">
+								<div class="flip-card">
+									<div class="flip-card-inner">
+										<div class="flip-card-front">
+											<i class="fas fa-chart-bar fa-3x"></i>
+											<h3>Interactive Visualizations</h3>
+										</div>
+										<div class="flip-card-back">
+											<p>I create compelling dashboards and reports using tools like Tableau, Power BI, and Matplotlib/Seaborn to communicate complex data stories effectively.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="colorlib-about" data-section="objective">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-12">
+								<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
+									<div class="col-md-12">
+										<div class="about-desc">
+											<span class="heading-meta">Goals</span>
+											<h2 class="colorlib-heading">Career Objective</h2>
+											<p>To secure a challenging role as a Data Scientist where I can apply my expertise in machine learning, data analytics, and predictive modeling. I aim to leverage my skills in developing AI-driven solutions to solve complex business problems, extract actionable insights from data, and contribute to organizational growth and innovation.</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				
+				<section class="colorlib-education" data-section="experience">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Experience</span>
+								<h2 class="colorlib-heading animate-box">My Professional Journey</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+								<ul class="timeline">
+									<li class="timeline-item">
+										<div class="timeline-icon"></div>
+										<div class="timeline-content">
+											<h4>AI Intern (Virtual) - Infosys Springboard</h4>
+											<p class="date">August 2025 - Present</p>
+											<p>As an AI Intern, I am immersed in a project to enhance information access for legal professionals. My primary responsibility involves developing an intelligent chatbot from the ground up. I engineered a complete data pipeline for this system, handling data retrieval, processing, and knowledge extraction. By leveraging Python, advanced NLP, and Retrieval-Augmented Generation (RAG) techniques, I am building a tool designed to deliver accurate and contextually relevant answers, thereby streamlining legal research processes.</p>
+										</div>
+									</li>
+									<li class="timeline-item">
+										<div class="timeline-icon"></div>
+										<div class="timeline-content">
+											<h4>Research Intern - Christ University</h4>
+											<p>During my research internship, I tackled the complex challenge of financial fraud detection using the large-scale IEEE-CIS dataset. My work involved intensive data preprocessing and feature engineering to prepare the data for modeling. I then trained and evaluated sophisticated models, including LightGBM fine-tuned with Bayesian optimization and advanced Temporal Convolutional Networks (TCN). I rigorously measured performance using key metrics like AUC-ROC and F1-score to validate the effectiveness of the detection system.</p>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="colorlib-education" data-section="education">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Education</span>
+								<h2 class="colorlib-heading animate-box">My Learning Path</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+								<ul class="timeline">
+									<li class="timeline-item">
+										<div class="timeline-icon"></div>
+										<div class="timeline-content">
+											<h4>Master of Science in Data Science</h4>
+											<p class="date">Christ (Deemed to be) University - Expected 2026</p>
+											<p>My Master's program is providing a deep and practical foundation in advanced data science concepts. The curriculum's focus on Machine Learning, Statistical Modelling, and Predictive Modelling has been instrumental in shaping my analytical skills. This academic journey has solidified my passion for using data to solve complex problems and has directly prepared me to contribute to a forward-thinking data science team.</p>
+										</div>
+									</li>
+									<li class="timeline-item">
+										<div class="timeline-icon"></div>
+										<div class="timeline-content">
+											<h4>Bachelors Degree in Computer Science, Mathematics, and Statistics</h4>
+											<p class="date">Christ (Deemed to be) University - 2021-2024</p>
+											<p>My undergraduate studies in Computer Science, Mathematics, and Statistics provided the essential trifecta of skills for a career in data science. This curriculum gave me a robust understanding of algorithms from computer science, the theoretical underpinnings of models from mathematics, and the principles of data analysis from statistics. This multidisciplinary foundation was where I first discovered my passion for finding patterns in data, setting the stage for my advanced studies.</p>
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="colorlib-skills" data-section="skills">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box"
+								data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Skills</span>
+								<h2 class="colorlib-heading animate-box">My Technical Proficiencies</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="progress-wrap">
+									<h3>Python</h3>
+									<div class="progress">
+										<div class="progress-bar color-1" role="progressbar" aria-valuenow="90"
+											aria-valuemin="0" aria-valuemax="100" style="width:90%">
+											<span>90%</span>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+								<div class="progress-wrap">
+									<h3>SQL (MySQL, SQLite)</h3>
+									<div class="progress">
+										<div class="progress-bar color-2" role="progressbar" aria-valuenow="85"
+											aria-valuemin="0" aria-valuemax="100" style="width:85%">
+											<span>85%</span>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="progress-wrap">
+									<h3>ML,DL & Frameworks</h3>
+									<div class="progress">
+										<div class="progress-bar color-3" role="progressbar" aria-valuenow="85"
+											aria-valuemin="0" aria-valuemax="100" style="width:85%">
+											<span>85%</span>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+								<div class="progress-wrap">
+									<h3>Data Handling (Pandas, NumPy)</h3>
+									<div class="progress">
+										<div class="progress-bar color-4" role="progressbar" aria-valuenow="95"
+											aria-valuemin="0" aria-valuemax="100" style="width:95%">
+											<span>95%</span>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
+								<div class="progress-wrap">
+									<h3>Data Visualization & BI (Tableau, Power BI)</h3>
+									<div class="progress">
+										<div class="progress-bar color-5" role="progressbar" aria-valuenow="90"
+											aria-valuemin="0" aria-valuemax="100" style="width:90%">
+											<span>90%</span>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
+								<div class="progress-wrap">
+									<h3>R Programming</h3>
+									<div class="progress">
+										<div class="progress-bar color-6" role="progressbar" aria-valuenow="70"
+											aria-valuemin="0" aria-valuemax="100" style="width:70%">
+											<span>70%</span>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="colorlib-services" data-section="projects">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Projects</span>
+								<h2 class="colorlib-heading">Portfolio of My Proven Expertise</h2>
+							</div>
+						</div>
+						<div class="row row-pt-md">
+							<div class="col-md-4 text-center animate-box">
+								<div class="services color-1">
+									<span class="icon"><i class="icon-data"></i></span>
+									<div class="desc">
+										<h3>Fraud Detection ML Benchmark</h3>
+										<p><strong>Problem:</strong> To build a robust system for detecting fraudulent business transactions.<br><strong>Process:</strong> Performed deep EDA and feature engineering, then benchmarked multiple ML models for optimal performance.<br><strong>Outcome:</strong> A high-accuracy model that provides actionable recommendations to mitigate financial risk.</p>
+										<p id="project-tool">Python | scikit-learn | Pandas</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-4 text-center animate-box">
+								<div class="services color-2">
+									<a href="https://github.com/Ciyakj/financial-chatbot" target="_blank">
+										<span class="icon"><i class="icon-github"></i></span>
+									</a>
+									<div class="desc">
+										<h3>AI Financial Document Chatbot</h3>
+										<p><strong>Problem:</strong> Manually extracting key metrics from dense financial documents is slow and inefficient.<br><strong>Process:</strong> Built an interactive Streamlit app with a RAG pipeline using LangChain and FAISS.<br><strong>Outcome:</strong> An AI chatbot that answers natural language questions about financial data, drastically cutting down research time.</p>
+										<p id="project-tool">Python | LangChain | FAISS | Streamlit</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-4 text-center animate-box">
+								<div class="services color-3">
+									<span class="icon"><i class="fas fa-heartbeat"></i></span>
+									<div class="desc">
+										<h3>MedSaarthi - Disease Risk Prediction</h3>
+										<p><strong>Problem:</strong> To create a proactive tool for assessing individual chronic disease risk.<br><strong>Process:</strong> Developed a predictive web app using a Random Forest model with a Python and Flask backend.<br><strong>Outcome:</strong> Provides clear, interpretable risk scores to help users make informed health decisions.</p>
+										<p id="project-tool">Python | Flask | Random Forest</p>
+									</div>
+								</div>
+							</div>
+						</div>
+                        <div class="row row-pt-md">
+                            <div class="col-md-4 text-center animate-box">
+								<div class="services color-4">
+									<span class="icon"><i class="fas fa-camera"></i></span>
+									<div class="desc">
+										<h3>FUSEP Ultrasound Image Classification</h3>
+										<p><strong>Problem:</strong> To improve the accuracy and efficiency of AI-powered medical diagnostics.<br><strong>Process:</strong> Leveraging PyTorch and advanced Transformer models to classify medical ultrasound images.<br><strong>Outcome (Ongoing):</strong> This research aims to achieve state-of-the-art performance in automated medical image analysis.</p>
+										<p id="project-tool">PyTorch | Transformers</p>
+									</div>
+								</div>
+							</div>
+                             <div class="col-md-4 text-center animate-box">
+								<div class="services color-5">
+									<a href="https://github.com/Ciyakj/NutriPlate" target="_blank">
+										<span class="icon"><i class="icon-github"></i></span>
+									</a>
+									<div class="desc">
+										<h3>NutriPlate - Nutrition Estimator</h3>
+										<p><strong>Problem:</strong> Lack of accessible tools for estimating the nutritional value of Indian cuisine.<br><strong>Process:</strong> Built a data-driven Streamlit application to analyze food items and calculate nutritional information.<br><strong>Outcome:</strong> An interactive tool that generates actionable dietary insights for healthier decision-making.</p>
+										<p id="project-tool">Python | Streamlit | Data Analysis</p>
+									</div>
+								</div>
+							</div>
+                        </div>
+					</div>
+				</section>
+				
+				<section class="colorlib-about" data-section="leadership">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Leadership & Involvement</span>
+								<h2 class="colorlib-heading animate-box">My Contributions</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
+								<div class="about-desc">
+									<div class="leadership-item">
+										<span class="icon"><i class="fas fa-users"></i></span>
+										<div class="text"><strong>IEEE Member:</strong> Active contributor to AI forums and university technology meetups.</div>
+									</div>
+									<div class="leadership-item">
+										<span class="icon"><i class="fas fa-cogs"></i></span>
+										<div class="text"><strong>TechRevamp Volunteer:</strong> Christ University student innovation team member.</div>
+									</div>
+									<div class="leadership-item">
+										<span class="icon"><i class="fas fa-calendar-alt"></i></span>
+										<div class="text"><strong>Event Organizer:</strong> International Seminar on Data Intelligence, 2024.</div>
+									</div>
+									<div class="leadership-item">
+										<span class="icon"><i class="fas fa-trophy"></i></span>
+										<div class="text"><strong>Competition Finalist:</strong> Top 5 in University Data Visualization Hackathon, 2023.</div>
+									</div>
+									<div class="leadership-item">
+										<span class="icon"><i class="fas fa-hands-helping"></i></span>
+										<div class="text"><strong>Peer Mentor:</strong> Guided 10+ junior students in ML projects through AI study circle.</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				
+				<section class="colorlib-about" data-section="certifications">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Certifications</span>
+								<h2 class="colorlib-heading animate-box">My Credentials</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInUp">
+								<div class="cert-card">
+									<span class="icon"><i class="fas fa-robot"></i></span>
+									<h4>AI-first Software Engineering</h4>
+									<p><strong>Infosys Springboard</strong> (Nov 2024)</p>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInUp">
+								<div class="cert-card">
+									<span class="icon"><i class="fas fa-chart-line"></i></span>
+									<h4>Predictive Modeling</h4>
+									<p><strong>L&T EduTech</strong> (Nov 2023)</p>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInUp">
+								<div class="cert-card">
+									<span class="icon"><i class="fas fa-database"></i></span>
+									<h4>Analytics with SQL and Python</h4>
+									<p><strong>Great Learning</strong> (Oct 2023)</p>
+								</div>
+							</div>
+							<div class="col-md-6 animate-box" data-animate-effect="fadeInUp">
+								<div class="cert-card">
+									<span class="icon"><i class="fas fa-palette"></i></span>
+									<h4>Data Visualisation</h4>
+									<p><strong>Tata Forage</strong> (Jul 2023)</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="colorlib-about" data-section="interests">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Hobbies</span>
+								<h2 class="colorlib-heading animate-box">Personal Interests</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-12">
+								<div class="about-desc">
+									<p>Beyond my professional pursuits, I am passionate about participating in tech meetups, contributing to open-source data science projects, and tackling data visualization challenges. These activities allow me to continuously learn, collaborate with peers, and stay current with the latest industry trends.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="colorlib-contact" data-section="contact">
+					<div class="colorlib-narrow-content">
+						<div class="row">
+							<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box"
+								data-animate-effect="fadeInLeft">
+								<span class="heading-meta">Get in Touch</span>
+								<h2 class="colorlib-heading">Contact</h2>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-12 animate-box" data-animate-effect="fadeInUp">
+								<p>I am actively seeking new opportunities and am excited to bring my skills to a challenging new role. If you believe my experience aligns with your team's goals, I would be delighted to connect. Please feel free to reach out.</p>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-10">
+								<div class="colorlib-feature colorlib-feature-sm animate-box"
+									data-animate-effect="fadeInLeft">
+									<div class="colorlib-icon">
+										<i class="icon-globe-outline"></i>
+									</div>
+									<div class="colorlib-text">
+										<p><a href="mailto:ciyakjoy@gmail.com">ciyakjoy@gmail.com</a></p>
+									</div>
+								</div>
+
+								<div class="colorlib-feature colorlib-feature-sm animate-box"
+									data-animate-effect="fadeInLeft">
+									<div class="colorlib-icon">
+										<i class="icon-map"></i>
+									</div>
+									<div class="colorlib-text">
+										<p>Bengaluru, Karnataka</p>
+									</div>
+								</div>
+								
+								<div class="colorlib-feature colorlib-feature-sm animate-box"
+									data-animate-effect="fadeInLeft">
+									<div class="colorlib-icon">
+										<i class="icon-phone"></i>
+									</div>
+									<div class="colorlib-text">
+										<p><a href="tel://+919567499332">+91-9567499332</a></p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</div>
+		</div>
+	</div>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.waypoints.min.js"></script>
+	<script src="js/jquery.flexslider-min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.countTo.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>
